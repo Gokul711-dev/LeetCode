@@ -49,7 +49,7 @@ _No weapons equipped yet._
 
 <div align="center">
 
-<a href="https://leetcode.com/YOUR_LEETCODE_USERNAME"><img src="https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode stats" width="100%"/></a>
+<a href="https://leetcode.com/gokul711-dev"><img src="https://leetcard.jacoblin.cool/gokul711-dev?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode stats" width="100%"/></a>
 
 </div>
 
