@@ -33,18 +33,18 @@
 <!--PLAYER:START-->
 | 🟢 Easy | 🟡 Medium | 🔴 Hard | ⭐ Total XP | 🔥 Streak | 🏅 Best streak |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| **0** | **0** | **0** | **0** | **0d** | **0d** |
+| **1** | **0** | **0** | **10** | **1d** | **1d** |
 
 ```text
-LEVEL 1 · Novice 🌱
-[░░░░░░░░░░░░░░░░░░░░] 0/100 XP  ->  Apprentice ⚔️
+LEVEL 2 · Novice 🌱
+[██░░░░░░░░░░░░░░░░░░] 10/100 XP  ->  Apprentice ⚔️
 ```
 <!--PLAYER:END-->
 
 **Weapons equipped (languages):**
 
 <!--LANGS:START-->
-_No weapons equipped yet._
+![Python](https://img.shields.io/badge/Python-1-70a5fd?style=for-the-badge)
 <!--LANGS:END-->
 
 <div align="center">
@@ -83,11 +83,11 @@ _No weapons equipped yet._
 ## 🏆 Achievements
 
 <!--ACHIEVEMENTS:START-->
-**0/11 unlocked**
+**1/11 unlocked**
 
 | | Achievement | How to earn | Status |
 |:---:|:---|:---|:---:|
-| 🔒 | **First Blood** | Solve your first problem | Locked |
+| 🩸 | **First Blood** | Solve your first problem | ✅ Unlocked |
 | 🔒 | **Warm-Up** | Solve 10 problems | Locked |
 | 🔒 | **Dungeon Crawler** | Solve 50 problems | Locked |
 | 🔒 | **Centurion** | Solve 100 problems | Locked |
@@ -105,7 +105,9 @@ _No weapons equipped yet._
 ## 🎒 Recent Loot
 
 <!--LOOT:START-->
-_No loot yet. Submit a solution on LeetCode and LeetSync will drop it here._
+| Date | Quest | Tier | Weapon |
+|:---|:---|:---:|:---|
+| 2026-12-03 | [Two Sum](1-two-sum) | 🟢 Easy | Python |
 <!--LOOT:END-->
 
 ---
