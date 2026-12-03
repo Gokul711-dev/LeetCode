@@ -33,18 +33,18 @@
 <!--PLAYER:START-->
 | 🟢 Easy | 🟡 Medium | 🔴 Hard | ⭐ Total XP | 🔥 Streak | 🏅 Best streak |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| **1** | **1** | **0** | **35** | **1d** | **1d** |
+| **1** | **2** | **0** | **60** | **1d** | **1d** |
 
 ```text
-LEVEL 2 · Novice 🌱
-[███████░░░░░░░░░░░░░] 35/100 XP  ->  Apprentice ⚔️
+LEVEL 3 · Novice 🌱
+[████████████░░░░░░░░] 60/100 XP  ->  Apprentice ⚔️
 ```
 <!--PLAYER:END-->
 
 **Weapons equipped (languages):**
 
 <!--LANGS:START-->
-![Python](https://img.shields.io/badge/Python-2-70a5fd?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-3-70a5fd?style=for-the-badge)
 <!--LANGS:END-->
 
 <div align="center">
@@ -109,6 +109,7 @@ LEVEL 2 · Novice 🌱
 |:---|:---|:---:|:---|
 | 2026-12-03 | [Two Sum](1-two-sum) | 🟢 Easy | Python |
 | 2026-12-03 | [Add Two Numbers](2-add-two-numbers) | 🟡 Medium | Python |
+| 2026-12-03 | [Longest Substring Without Repeating Characters](3-longest-substring-without-repeating-characters) | 🟡 Medium | Python |
 <!--LOOT:END-->
 
 ---
