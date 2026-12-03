@@ -1,212 +1,211 @@
-# LeetCode
-My LeetCode practice
-<!-- ===================== HEADER ===================== -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Gokul%20G&fontSize=50&fontColor=fff&animation=fadeIn&fontAlignY=36&desc=Python%20Developer%20%7C%20Software%20Engineer%20%7C%20Web%20Developer&descAlignY=58&descSize=18" width="100%"/>
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=LEETCODE%20QUEST&fontSize=54&fontColor=fff&animation=twinkling&fontAlignY=38&desc=Every%20solved%20problem%20is%20XP.%20Every%20streak%20is%20a%20combo.&descAlignY=60&descSize=17" width="100%"/>
+ 
 <div align="center">
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=700&lines=Building+and+shipping+software+end+to+end;Python+%7C+FastAPI+%7C+Flask+%7C+SQL;Responsive+web+apps+on+Vercel+%26+Netlify;Local+AI+assistants+%7C+RAG+%7C+Ollama;Open+to+fresher+developer+roles)](https://git.io/typing-svg)
-
-<a href="https://linkedin.com/in/gokul-g-7ak2024"><img src="https://img.shields.io/badge/LinkedIn-Gokul%20G-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://ahisevenstudio.netlify.app"><img src="https://img.shields.io/badge/Portfolio-Visit-70a5fd?style=for-the-badge&logo=netlify&logoColor=white"/></a>
-<a href="https://behance.net/gokulg74"><img src="https://img.shields.io/badge/Behance-gokulg74-1769FF?style=for-the-badge&logo=behance&logoColor=white"/></a>
-<a href="https://dribbble.com/gokulg07-co"><img src="https://img.shields.io/badge/Dribbble-gokulg07--co-EA4C89?style=for-the-badge&logo=dribbble&logoColor=white"/></a>
-<a href="mailto:gokulg29.co@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-
-<img src="https://komarev.com/ghpvc/?username=Gokul711-dev&color=70a5fd&style=flat-square&label=Profile+Views"/>
-
+ 
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=70A5FD&center=true&vCenter=true&width=720&lines=%E2%96%B6+PRESS+START;Solve+problems.+Earn+XP.+Level+up.;Defeat+the+Hard+bosses.;Keep+the+streak+alive+%F0%9F%94%A5)](https://git.io/typing-svg)
+ 
+<img src="assets/player-card.svg" alt="Player card" width="100%"/>
+ 
+<br/>
+ 
+<img src="https://img.shields.io/badge/Auto--synced%20by-LeetSync-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
+<img src="https://img.shields.io/badge/Stats%20updated%20by-GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
+ 
 </div>
-
+ 
 ---
-
-## 👨‍💻 About Me
-
-```python
-class Gokul:
-    role      = ["Python Developer", "Software Engineer", "Web Developer"]
-    education = "BCA, Kuvempu University (2022-2025)"
-    based_in  = "Bengaluru, Karnataka, India"
-    languages = ["English", "Hindi", "Kannada", "Tamil"]
-
-    builds = [
-        "Python backend APIs (FastAPI, Flask)",
-        "Responsive websites, from Figma prototype to live deploy",
-        "Local AI assistants with RAG and tool calling",
-    ]
-
-    def current_focus(self):
-        return ["FastAPI + Docker", "RAG / local LLM pipelines", "Cisco Ethical Hacker"]
-
-    def open_to(self):
-        return "Fresher / internship roles in Python, software and web development"
+ 
+## 🎮 Main Menu
+ 
+<div align="center">
+ 
+| | | |
+|:---:|:---:|:---:|
+| [**🧙 Player Stats**](#-player-stats) | [**🏆 Achievements**](#-achievements) | [**🎒 Recent Loot**](#-recent-loot) |
+| [**👹 Boss Fights**](#-boss-fights) | [**🗺️ Skill Tree**](#️-skill-tree) | [**🎲 Pick a Quest**](#-pick-a-quest) |
+ 
+</div>
+ 
+---
+ 
+## 🧙 Player Stats
+ 
+<!--PLAYER:START-->
+| 🟢 Easy | 🟡 Medium | 🔴 Hard | ⭐ Total XP | 🔥 Streak | 🏅 Best streak |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| **0** | **0** | **0** | **0** | **0d** | **0d** |
+ 
+```text
+LEVEL 1 · Novice 🌱
+[░░░░░░░░░░░░░░░░░░░░] 0/100 XP  ->  Apprentice ⚔️
 ```
-
-I build and ship software end to end: writing, debugging, testing, explaining and deploying code. SQL, data work and UI/UX design are my supporting skills, and applied security keeps me careful about what I build.
-
----
-
-## 🛠️ Tech Stack
-
+<!--PLAYER:END-->
+ 
+**Weapons equipped (languages):**
+ 
+<!--LANGS:START-->
+_No weapons equipped yet._
+<!--LANGS:END-->
+ 
 <div align="center">
-
-<img src="https://skillicons.dev/icons?i=py,flask,fastapi,js,html,css,bash,mysql,pandas,sklearn&perline=10" /><br/>
-<img src="https://skillicons.dev/icons?i=docker,git,github,linux,kali,vercel,netlify,powerbi,figma,ps,ai&perline=11" />
-
+ 
+<a href="https://leetcode.com/YOUR_LEETCODE_USERNAME"><img src="https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode stats" width="100%"/></a>
+ 
 </div>
-
-| Category | Tools & Technologies |
-|:---|:---|
-| **Languages** | Python (sockets, threading, automation), SQL, JavaScript, HTML5, CSS3, Bash |
-| **Web & Backend** | Flask, FastAPI, REST APIs, responsive design, deployment on Vercel and Netlify |
-| **Data & AI** | Pandas, scikit-learn, CNN training and evaluation, RAG pipelines, LLM integration, ChromaDB, Ollama, Power BI |
-| **Tools** | Git & GitHub, Docker, Linux (Kali, Ubuntu), Jupyter, VirtualBox, AI-assisted coding (Claude, ChatGPT) |
-| **Design** | Figma (incl. Figma Make), Adobe XD, Penpot, Photoshop, Illustrator, Canva, UI/UX case studies |
-| **Security (applied)** | Nmap, Burp Suite, Metasploit, OWASP Top 10, MITRE ATT&CK, CVSS 3.1 |
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Gokul711-dev&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gokul711-dev&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Gokul711-dev&theme=tokyonight&hide_border=true" />
-
-<img src="https://github-profile-trophy.vercel.app/?username=Gokul711-dev&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7" />
-
-</div>
-
----
-
-## 🔬 Featured Projects
-
-### 💻 Software & AI
-
-<div align="center">
-
-| Project | Stack | Highlights |
-|:---|:---|:---|
-| [**A.H.I. (Jane OS)**<br/>Local AI Assistant](https://github.com/Gokul711-dev) | `Python` `Ollama` `ChromaDB` | Privacy-first assistant running on your own machine · multi-model routing (Llama 3.1, Qwen2.5-Coder) · tool calling (web search, files, code execution) · RAG over documents · short- and long-term memory · orchestrator agent loop with intent classification and approval gates for risky actions |
-| [**Pneumonia Detection**<br/>Web App](https://github.com/Gokul711-dev) | `Python` `FastAPI` `CNN` | BCA final-year project (2025) · chest X-ray classifier with **93% accuracy** · preprocessing, evaluation and a FastAPI REST API for predictions |
-
-</div>
-
-### 🌐 Web Projects
-
-<div align="center">
-
-| Project | Stack | Highlights |
-|:---|:---|:---|
-| [**Ahi Seven Studio**](https://ahidesignart7.vercel.app) | `HTML` `CSS` `JS` `Vercel` | Responsive studio site with services, featured case studies and a contact section |
-| [**Designer Portfolio**](https://ahisevenstudio.netlify.app) | `HTML` `CSS` `JS` `Netlify` | UI/UX portfolio with six case studies and a four-step design process |
-| [**DesignersHub**](https://designer-hub-ahi.vercel.app) | `Multi-page site` `Vercel` | Learning hub: UI/UX, design systems, brand identity, tools, cheatsheets, learning paths, blog, community |
-| [**Aakrish.ai Techno Planner**](https://aakrish-techno-planner.netlify.app) | `Interactive web app` `Netlify` | Live sliders · INR / USD / AED view · MRR, gross margin, LTV:CAC and 12-month forecast calculators · 15-product catalog · English / Kannada overlay |
-| [**AI Analytics Dashboard**](https://behance.net/gallery/243661815) | `Figma Make` | Dark-mode admin dashboard documented as a Behance case study |
-
-</div>
-
-### 📌 Pinned Repositories
-
-<div align="center">
-
-<a href="https://github.com/Gokul711-dev/Python_Security_Tools"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Gokul711-dev&repo=Python_Security_Tools&theme=tokyonight&hide_border=true" /></a>
-<a href="https://github.com/Gokul711-dev/Cybersecurity-Home-Lab"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Gokul711-dev&repo=Cybersecurity-Home-Lab&theme=tokyonight&hide_border=true" /></a>
-
-</div>
-
----
-
-## 💼 Experience
-
-<details open>
-<summary><b>🎨 Freelance Web Designer, Developer & Video Editor</b> · Ahi Seven Studio · Remote · <i>Feb 2026 – Present</i></summary>
-
-<br/>
-
-- Designed and built responsive websites and admin dashboards, taking each from Figma or Adobe XD prototype to a live deployment on Vercel or Netlify
-- Built UI/UX case studies from problem framing to interactive prototypes and presented them for stakeholder feedback
-- Edited and color-graded video in DaVinci Resolve and produced short-form content in CapCut
-
-</details>
-
+ 
 <details>
-<summary><b>🤝 Operations & Client Coordinator</b> · Family Business · Karnataka · <i>Jun 2026 – Present</i></summary>
-
+<summary><b>📜 Rules of the game (XP and ranks)</b></summary>
+ 
 <br/>
-
-- Coordinated work across onsite and offsite locations and acted as the main customer contact: understanding requirements, sharing updates and resolving issues
-
+ 
+| Quest tier | XP reward |
+|:---|:---:|
+| 🟢 Easy | +10 |
+| 🟡 Medium | +25 |
+| 🔴 Hard | +60 |
+ 
+| XP needed | Rank |
+|:---:|:---|
+| 0 | 🌱 Novice |
+| 100 | ⚔️ Apprentice |
+| 300 | 🗡️ Adventurer |
+| 700 | 🛡️ Knight |
+| 1500 | 🏆 Champion |
+| 3000 | 👑 Grandmaster |
+| 6000 | 🐉 Legend |
+ 
+**Streak** = consecutive days on which at least one new problem was pushed to this repo.
+ 
 </details>
-
+ 
+---
+ 
+## 🏆 Achievements
+ 
+<!--ACHIEVEMENTS:START-->
+**0/11 unlocked**
+ 
+| | Achievement | How to earn | Status |
+|:---:|:---|:---|:---:|
+| 🔒 | **First Blood** | Solve your first problem | Locked |
+| 🔒 | **Warm-Up** | Solve 10 problems | Locked |
+| 🔒 | **Dungeon Crawler** | Solve 50 problems | Locked |
+| 🔒 | **Centurion** | Solve 100 problems | Locked |
+| 🔒 | **Boss Slayer** | Defeat your first Hard problem | Locked |
+| 🔒 | **Hard Mode** | Defeat 10 Hard problems | Locked |
+| 🔒 | **Balanced Build** | 10+ solved in every difficulty | Locked |
+| 🔒 | **On Fire** | 3-day streak | Locked |
+| 🔒 | **Unstoppable** | 7-day streak | Locked |
+| 🔒 | **Month of Grind** | 30-day streak | Locked |
+| 🔒 | **Polyglot** | Solve in 3+ languages | Locked |
+<!--ACHIEVEMENTS:END-->
+ 
+---
+ 
+## 🎒 Recent Loot
+ 
+<!--LOOT:START-->
+_No loot yet. Submit a solution on LeetCode and LeetSync will drop it here._
+<!--LOOT:END-->
+ 
+---
+ 
+## 👹 Boss Fights
+ 
+Every 🔴 Hard problem I have defeated:
+ 
+<!--BOSS:START-->
+_No boss defeated yet. Pick a 🔴 Hard problem and claim **+60 XP**._
+<!--BOSS:END-->
+ 
+---
+ 
+## 🗺️ Skill Tree
+ 
+My route through the data structures and algorithms world. Each branch unlocks the next.
+ 
+```mermaid
+flowchart LR
+    A([🌱 Start]) --> B[Arrays & Strings]
+    B --> C[Hashing]
+    B --> D[Two Pointers]
+    D --> E[Sliding Window]
+    C --> F[Stack & Queue]
+    D --> G[Binary Search]
+    F --> H[Linked List]
+    G --> I[Trees & BST]
+    H --> I
+    I --> J[Heap / Priority Queue]
+    I --> K[Tries]
+    I --> L[Backtracking]
+    J --> M[Graphs]
+    L --> M
+    M --> N[Dynamic Programming]
+    N --> O([👑 Grandmaster])
+ 
+    classDef start fill:#1f6feb,stroke:#70a5fd,color:#fff;
+    classDef end1 fill:#8957e5,stroke:#bf91f3,color:#fff;
+    class A start;
+    class O end1;
+```
+ 
 <details>
-<summary><b>🐍 Python (AI/ML) Intern</b> · Net2Next Technologies, Chikkamagaluru · <i>Feb 2025 – Mar 2025</i></summary>
-
+<summary><b>🧭 Quest checklist (tick these off in your own fork or edit)</b></summary>
+ 
 <br/>
-
-- Supported model training, evaluation and deployment pipelines for a Python AI/ML module and validated system outputs
-
+ 
+- [ ] Arrays & Strings
+- [ ] Hashing
+- [ ] Two Pointers
+- [ ] Sliding Window
+- [ ] Stack & Queue
+- [ ] Binary Search
+- [ ] Linked List
+- [ ] Trees & BST
+- [ ] Heap / Priority Queue
+- [ ] Tries
+- [ ] Backtracking
+- [ ] Graphs
+- [ ] Dynamic Programming
+ 
 </details>
-
+ 
 ---
-
-## 🛡️ Applied Security
-
+ 
+## 🎲 Pick a Quest
+ 
+<div align="center">
+ 
+<a href="https://leetcode.com/problems/random-one-question/all"><img src="https://img.shields.io/badge/🎲%20Random%20Quest-Roll%20the%20dice-8957e5?style=for-the-badge"/></a>
+<a href="https://leetcode.com/problemset/?difficulty=EASY"><img src="https://img.shields.io/badge/🟢%20Easy-Warm%20up-3fb950?style=for-the-badge"/></a>
+<a href="https://leetcode.com/problemset/?difficulty=MEDIUM"><img src="https://img.shields.io/badge/🟡%20Medium-Grind-d29922?style=for-the-badge"/></a>
+<a href="https://leetcode.com/problemset/?difficulty=HARD"><img src="https://img.shields.io/badge/🔴%20Hard-Boss%20fight-f85149?style=for-the-badge"/></a>
+ 
+</div>
+ 
+---
+ 
+## ⚙️ How this repo works
+ 
 <details>
-<summary><b>Security tools, home lab and credentials</b> (click to expand)</summary>
-
+<summary><b>Under the hood (click to expand)</b></summary>
+ 
 <br/>
-
-Security is my strongest side interest, and it makes me a more careful backend and web developer.
-
-| Project | Stack | Highlights |
-|:---|:---|:---|
-| [**Python Security Tools**](https://github.com/Gokul711-dev/Python_Security_Tools) | `Python` `Sockets` `Threading` | Multi-threaded TCP port scanner · subdomain enumerator with concurrent DNS · hash identifier with Hashcat wrapper |
-| [**Pentest Home Lab**](https://github.com/Gokul711-dev/Cybersecurity-Home-Lab) | `Kali Linux` `Metasploit` `Burp Suite` `DVWA` `VirtualBox` | 16 lab vulnerabilities documented with CVE, CVSS 3.1 and MITRE ATT&CK mapping · isolated 3-VM network · SQLi, XSS, LFI, CSRF and file upload attacks |
-
-![ISC2 CC](https://img.shields.io/badge/ISC2-Certified%20in%20Cybersecurity-005F9E?style=flat-square)
-![TCM](https://img.shields.io/badge/TCM%20Security-Practical%20Ethical%20Hacking-1C1C1E?style=flat-square)
-![Cisco](https://img.shields.io/badge/Cisco%20CEH-In%20Progress-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-gokulg07.co-212C42?style=flat-square&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/gokulg07.co)
-
+ 
+1. I submit a solution on LeetCode.
+2. **LeetSync** pushes it to this repo as a new problem folder.
+3. A **GitHub Action** (`.github/workflows/update-readme.yml`) runs `scripts/update_readme.py`.
+4. The script counts problems, XP, streaks, languages and achievements, rewrites the sections between the `<!--NAME:START-->` and `<!--NAME:END-->` markers in this README, and redraws the animated player card in `assets/player-card.svg`.
+ 
 </details>
-
+ 
 ---
-
-## 🎓 Education & Certifications
-
-| | |
-|:---|:---|
-| 🎓 **BCA** | Kuvempu University, Adichunchanagiri Institute of Business Management · Sep 2022 – Jun 2025 |
-| 🐍 **Great Learning Academy** | Python Advanced and Machine Learning · Data Science in Python · Front-End Web Development |
-| 🔐 **ISC2 CC** | Certified in Cybersecurity · May 2026 |
-
----
-
-## 📈 Contribution Activity
-
+ 
 <div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Gokul711-dev&theme=tokyo-night&bg_color=0d1117&color=70a5fd&line=bf91f3&point=ffffff&area=true&hide_border=true" width="100%"/>
-
+ 
+*"First, solve the problem. Then, write the code."*
+ 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=110&section=footer" width="100%"/>
+ 
 </div>
-
----
-
-<div align="center">
-
-### 📫 Let's Connect
-
-I'm open to Python, software and web developer roles. Reach out!
-
-<a href="https://linkedin.com/in/gokul-g-7ak2024"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://github.com/Gokul711-dev"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="https://ahisevenstudio.netlify.app"><img src="https://img.shields.io/badge/Portfolio-70a5fd?style=for-the-badge&logo=netlify&logoColor=white"/></a>
-<a href="mailto:gokulg29.co@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-
-*"Build it. Break it to understand it. Ship it."*
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%"/>
+ 
