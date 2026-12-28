@@ -33,18 +33,18 @@
 <!--PLAYER:START-->
 | 🟢 Easy | 🟡 Medium | 🔴 Hard | ⭐ Total XP | 🔥 Streak | 🏅 Best streak |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| **1** | **2** | **0** | **60** | **0d** | **1d** |
+| **1** | **2** | **1** | **120** | **1d** | **1d** |
 
 ```text
-LEVEL 3 · Novice 🌱
-[████████████░░░░░░░░] 60/100 XP  ->  Apprentice ⚔️
+LEVEL 4 · Apprentice ⚔️
+[██░░░░░░░░░░░░░░░░░░] 20/200 XP  ->  Adventurer 🗡️
 ```
 <!--PLAYER:END-->
 
 **Weapons equipped (languages):**
 
 <!--LANGS:START-->
-![Python](https://img.shields.io/badge/Python-3-70a5fd?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-4-70a5fd?style=for-the-badge)
 <!--LANGS:END-->
 
 <div align="center">
@@ -83,7 +83,7 @@ LEVEL 3 · Novice 🌱
 ## 🏆 Achievements
 
 <!--ACHIEVEMENTS:START-->
-**1/11 unlocked**
+**2/11 unlocked**
 
 | | Achievement | How to earn | Status |
 |:---:|:---|:---|:---:|
@@ -91,7 +91,7 @@ LEVEL 3 · Novice 🌱
 | 🔒 | **Warm-Up** | Solve 10 problems | Locked |
 | 🔒 | **Dungeon Crawler** | Solve 50 problems | Locked |
 | 🔒 | **Centurion** | Solve 100 problems | Locked |
-| 🔒 | **Boss Slayer** | Defeat your first Hard problem | Locked |
+| 👹 | **Boss Slayer** | Defeat your first Hard problem | ✅ Unlocked |
 | 🔒 | **Hard Mode** | Defeat 10 Hard problems | Locked |
 | 🔒 | **Balanced Build** | 10+ solved in every difficulty | Locked |
 | 🔒 | **On Fire** | 3-day streak | Locked |
@@ -107,6 +107,7 @@ LEVEL 3 · Novice 🌱
 <!--LOOT:START-->
 | Date | Quest | Tier | Weapon |
 |:---|:---|:---:|:---|
+| 2026-12-28 | [Median Of Two Sorted Arrays](4-median-of-two-sorted-arrays) | 🔴 Hard | Python |
 | 2026-12-03 | [Two Sum](1-two-sum) | 🟢 Easy | Python |
 | 2026-12-03 | [Add Two Numbers](2-add-two-numbers) | 🟡 Medium | Python |
 | 2026-12-03 | [Longest Substring Without Repeating Characters](3-longest-substring-without-repeating-characters) | 🟡 Medium | Python |
@@ -119,7 +120,7 @@ LEVEL 3 · Novice 🌱
 Every 🔴 Hard problem I have defeated:
 
 <!--BOSS:START-->
-_No boss defeated yet. Pick a 🔴 Hard problem and claim **+60 XP**._
+- 🔴 [Median Of Two Sorted Arrays](4-median-of-two-sorted-arrays)
 <!--BOSS:END-->
 
 ---
