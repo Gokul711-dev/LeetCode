@@ -33,7 +33,7 @@
 <!--PLAYER:START-->
 | 🟢 Easy | 🟡 Medium | 🔴 Hard | ⭐ Total XP | 🔥 Streak | 🏅 Best streak |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| **1** | **2** | **1** | **120** | **1d** | **1d** |
+| **1** | **2** | **1** | **120** | **0d** | **1d** |
 
 ```text
 LEVEL 4 · Apprentice ⚔️
